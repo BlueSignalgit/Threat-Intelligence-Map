@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:01:35.707723+00:00",
+  "generatedAt": "2026-12-12T09:31:06.856626+00:00",
   "indicators": [
     {
       "ip": "50.16.16.211",
@@ -19,6 +19,18 @@
     }
   ],
   "vulnerabilities": [
+    {
+      "id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "ransomware": "Unknown",
+      "source": "CISA KEV"
+    },
     {
       "id": "CVE-2026-136858",
       "vendor": "JetBrains",
@@ -21923,15 +21935,15 @@
   "sources": {
     "feodo": {
       "status": "ok",
-      "lastSuccess": "2026-12-11T15:01:35.946218+00:00",
+      "lastSuccess": "2026-12-12T09:31:06.912618+00:00",
       "url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.json",
       "count": 1
     },
     "cisa": {
       "status": "ok",
-      "lastSuccess": "2026-12-11T15:01:36.279601+00:00",
+      "lastSuccess": "2026-12-12T09:31:07.003050+00:00",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "count": 1825
+      "count": 1826
     }
   }
 }
