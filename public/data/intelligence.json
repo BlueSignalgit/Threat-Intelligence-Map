@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:01:29.891684+00:00",
+  "generatedAt": "2026-12-17T05:49:02.650627+00:00",
   "indicators": [
     {
       "ip": "50.16.16.211",
@@ -265,6 +265,18 @@
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
       "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "ransomware": "Unknown",
+      "source": "CISA KEV"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
@@ -22211,15 +22223,15 @@
   "sources": {
     "feodo": {
       "status": "ok",
-      "lastSuccess": "2026-12-16T21:01:30.035918+00:00",
+      "lastSuccess": "2026-12-17T05:49:02.834257+00:00",
       "url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.json",
       "count": 1
     },
     "cisa": {
       "status": "ok",
-      "lastSuccess": "2026-12-16T21:01:30.214294+00:00",
+      "lastSuccess": "2026-12-17T05:49:02.974718+00:00",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "count": 1849
+      "count": 1850
     }
   }
 }
