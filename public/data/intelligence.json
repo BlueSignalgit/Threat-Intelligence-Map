@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:59:09.202373+00:00",
+  "generatedAt": "2026-12-17T22:02:33.323746+00:00",
   "indicators": [
     {
       "ip": "50.16.16.211",
@@ -19,6 +19,42 @@
     }
   ],
   "vulnerabilities": [
+    {
+      "id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "ransomware": "Unknown",
+      "source": "CISA KEV"
+    },
+    {
+      "id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "ransomware": "Unknown",
+      "source": "CISA KEV"
+    },
+    {
+      "id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "ransomware": "Unknown",
+      "source": "CISA KEV"
+    },
     {
       "id": "CVE-2022-32793",
       "vendor": "Apple",
@@ -22223,15 +22259,15 @@
   "sources": {
     "feodo": {
       "status": "ok",
-      "lastSuccess": "2026-12-17T12:59:09.242982+00:00",
+      "lastSuccess": "2026-12-17T22:02:33.552168+00:00",
       "url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.json",
       "count": 1
     },
     "cisa": {
       "status": "ok",
-      "lastSuccess": "2026-12-17T12:59:09.397204+00:00",
+      "lastSuccess": "2026-12-17T22:02:33.794691+00:00",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "count": 1850
+      "count": 1853
     }
   }
 }
