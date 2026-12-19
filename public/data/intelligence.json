@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:00:13.364326+00:00",
+  "generatedAt": "2026-12-19T17:01:18.609565+00:00",
   "indicators": [
     {
       "ip": "50.16.16.211",
@@ -22355,13 +22355,13 @@
   "sources": {
     "feodo": {
       "status": "ok",
-      "lastSuccess": "2026-12-19T12:00:13.535655+00:00",
+      "lastSuccess": "2026-12-19T17:01:18.696675+00:00",
       "url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.json",
       "count": 1
     },
     "cisa": {
       "status": "ok",
-      "lastSuccess": "2026-12-19T12:00:13.739805+00:00",
+      "lastSuccess": "2026-12-19T17:01:18.856317+00:00",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "count": 1861
     }
